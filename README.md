@@ -61,11 +61,11 @@ At the highest noise and JPEG level, AR led A by **3.22 pp** with noise first an
 
 ## Quick start
 
-From the repository root with Python 3.12+ and NumPy, verify the main findings and the supplementary estimates on CPU. Both commands run offline without weights or dataset downloads.
+From the repository root with Python 3.12+ and NumPy, verify the main findings, file provenance and supplementary estimates on CPU. Both commands run offline without weights or dataset downloads.
 
 ~~~sh
 python scripts/verify_results.py
-python scripts/supplement.py --check
+python scripts/verify_provenance.py
 ~~~
 
 To rebuild the tables and plots and run the statistical tests in a fresh environment:
@@ -73,7 +73,7 @@ To rebuild the tables and plots and run the statistical tests in a fresh environ
 ~~~sh
 python -m pip install -r requirements-analysis.txt
 python scripts/rebuild.py
-python scripts/supplement.py --check
+python scripts/verify_provenance.py
 python scripts/supplement_figures.py
 python -m unittest discover -s src/statistics
 ~~~
@@ -89,14 +89,24 @@ Outputs go to build/. The verification script checks the byte integrity of the d
 | [results](results) · [figures](figures) | Compact decision arrays, archived tables, curves and plots |
 | [checkpoints](checkpoints) · [docs](docs) | Weight hashes, methods, provenance and interpretation |
 
+## Research development and collaboration
+
+Four contributors worked across eight branches in a private course repository. The archive traces **94 project-related non-merge commits** and **five pull requests** through a selection of 32 milestones. The public Git history begins with the consolidated release.
+
+[Research timeline](docs/collaboration/research_timeline.md) · [Development records](docs/collaboration/development_records.csv) · [PR outcomes](docs/collaboration/pull_requests.md) · [Independent checks](docs/collaboration/verification_history.md)
+
+Of 38 research CSVs, 35 matched original team files byte for byte. Two tables were prepared for distribution and one extends the analysis. The [collaboration archive](docs/collaboration/README.md) explains which checks readers can repeat and which rely on private records.
+
 ## Author contributions
 
-| Contributor | Work |
+| Contributor | Responsibilities and evidence |
 |---|---|
-| Yunfan Cui | Trained and evaluated seeds 2026 and 4220, completed supplementary evaluation and checked [prediction records](results/cross_dataset). |
-| **Shangwen Pei** | Coordinated the study, aggregated [paired estimates](results/primary/family.csv), decomposed [student errors](results/primary/events.csv), integrated cross-dataset results and packaged the [reproduction tools](scripts). |
-| Hengyi Xiang | Independently reviewed experimental evidence, reconstructed decision counts and audited a [matched test condition](results/verification/spotcheck.json). |
-| Hengrui Zhang | Trained seed 42, archived weights and checked [selection scores and trajectories](results/training) for all nine runs. |
+| [Yunfan Cui](https://github.com/fan-1-cui) | Trained six students across two seeds, checked training continuity and delivered [matched test predictions and checkpoint mappings](results/cross_dataset/inputs.csv). |
+| [Shangwen Pei](https://github.com/Scottt-booot) | Coordinated the study, integrated the [shared training pipeline](src/experiment), developed [cross-seed statistics](src/statistics), decomposed errors and integrated both datasets. Maintains the public release and [supplementary analysis](supplementary/README.md). |
+| [Hengyi Xiang](https://github.com/hengyixiang1506-star) | Independently checked training and evaluation records, reconstructed ordered decision counts and [audited a test contrast](results/verification/spotcheck.json). |
+| [Hengrui Zhang](https://github.com/Hengrui-bot) | Contributed the student architecture and early analysis, trained seed 42, implemented [evaluation](src/experiment/dda_eval.py) and audited [nine training histories](results/training). |
+
+[Evidence by contributor](docs/collaboration/contribution_evidence.md) · [File provenance](docs/collaboration/artifact_provenance.csv)
 
 ## Scope and limitations
 

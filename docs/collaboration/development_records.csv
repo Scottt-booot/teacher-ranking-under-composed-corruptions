@@ -1,0 +1,33 @@
+date,author,github_username,source_commit_sha,phase,technical_summary,integration_status,related_public_path
+2026-10-14,Shangwen Pei,Scottt-booot,c390b7b45f72fed41c452b841f76fc38254ebf7c,1,Refined research direction and literature scope,main,paper/report.pdf
+2026-10-15,Shangwen Pei,Scottt-booot,1e280d37c5091bb6c0225cf42c60d4757aa85589,1,Completed proposal and checked references,main,docs/experimental_design.md
+2026-11-15,Shangwen Pei,Scottt-booot,918c14e206159196b86a59789120ad218425beda,2,Shared the training pipeline and deterministic view generator,main,src/experiment
+2026-11-17,Hengrui Zhang,Hengrui-bot,ac5795e62a5352100df55581d145308b21df769f,2,Delivered unified 25-condition inference,main,src/experiment/dda_eval.py
+2026-11-17,Hengrui Zhang,Hengrui-bot,ed4d35aa815020a51cf94df7ebb5b99fd514d53c,2,Implemented early evaluation and analysis,main,src/experiment/dda_analysis.py
+2026-11-17,Hengrui Zhang,Hengrui-bot,eda4e22e1afc8d5fd8a39b7bdffe1df8aa9af2e3,2,Corrected exact ties and checked ranking stability,main,results/primary/rpr.csv
+2026-11-17,Hengyi Xiang,hengyixiang1506-star,e8d0f76301afc166fe0857cd91e15b4deea16aae,3,Submitted pilot verification in PR 1,branch,docs/collaboration/verification_history.md
+2026-11-17,Hengyi Xiang,hengyixiang1506-star,b0e471811a41afe6f51f5f1f7812b38adb752fc4,3,Submitted formal verification in PR 2,branch,docs/collaboration/verification_history.md
+2026-11-17,Hengyi Xiang,hengyixiang1506-star,2cfeaeb2f0645cb7e828290bbef63bda24591352,3,Delivered pilot evidence separately on main,main,docs/collaboration/verification_history.md
+2026-11-17,Hengyi Xiang,hengyixiang1506-star,b694fb1a2da778066aac1c3df19c182c34a432cf,3,Delivered formal evidence separately on main,main,docs/collaboration/verification_history.md
+2026-11-18,Yunfan Cui,fan-1-cui,082fe54c8fee35ab3efb5dcb056089055ca82844,3,Archived student selection evidence,main,checkpoints/checkpoint_manifest.csv
+2026-11-18,Yunfan Cui,fan-1-cui,1e73e80d3c71213725d95f988642ccad17fb3217,3,Documented seed 2026 evaluation,main,results/primary/per_seed_accuracy.csv
+2026-11-18,Shangwen Pei,Scottt-booot,5c239e4d1b1dea7e281f4a0560c483decba44555,3,Reviewed interim evidence and organized the interim report,branch,docs/collaboration/research_timeline.md
+2026-11-30,Shangwen Pei,Scottt-booot,74a678f29def5cd27a402a0f50d7c06ae3139926,4,Implemented cross-seed statistics and regression tests,branch,src/statistics
+2026-12-04,Hengyi Xiang,hengyixiang1506-star,07dd3e123454fc1c966718877d5034ada4c4e157,4,Rechecked the repaired training archive,main,docs/collaboration/verification_history.md
+2026-12-05,Hengrui Zhang,Hengrui-bot,5643a7d22c50219fcc240f393f191ec80aade601,4,Documented view reconstruction and seed 42 handoff,main,results/training/curves_data.csv
+2026-12-05,Hengrui Zhang,Hengrui-bot,120257a3f855d8355e176e63df97acfb88f6c463,4,Added structured metrics and checksums,main,results/training/runs.csv
+2026-12-07,Shangwen Pei,Scottt-booot,428d35c40c3ff05c48a1b1dcced7d45ce354982d,4,Recorded seed 42 acceptance and analysis handoff,main,docs/collaboration/verification_history.md
+2026-12-08,Hengyi Xiang,hengyixiang1506-star,a0657d2518b63bc202c0edf2f0c73e851a3e6fa8,4,Independently checked seed 42 metrics,main,docs/collaboration/verification_history.md
+2026-12-10,Hengyi Xiang,hengyixiang1506-star,34c96b7fc322dd5ad78ff94320cf76bb2f4faaaf,4,Reproduced seed 42 order comparisons,main,results/primary/order_effects.csv
+2026-12-12,Hengrui Zhang,Hengrui-bot,16f65c36513c7650caf4c3636001279b852636ce,5,Documented checkpoint provenance and verification,main,checkpoints/checkpoint_manifest.csv
+2026-12-12,Yunfan Cui,fan-1-cui,5c17427e857e60e5a37103005154fe78e8df1013,5,Delivered two seeds and investigated prediction differences,main,results/primary/per_seed_accuracy.csv
+2026-12-12,Yunfan Cui,fan-1-cui,cd7d709da5404b5048813fa0b39e397b395bc1c8,5,Checked continuity of resumed training,main,docs/limitations.md
+2026-12-12,Shangwen Pei,Scottt-booot,1abaa091c0b36d1f453f341665796bca3128ac21,5,Consolidated paired three-seed estimates,main,results/inputs/primary-results
+2026-12-12,Shangwen Pei,Scottt-booot,3b57cec40d42b3772771ee41cd001b96560f7128,5,Added direction and interval evidence,main,results/primary/family.csv
+2026-12-12,Hengyi Xiang,hengyixiang1506-star,de1dab3a51c88e66edaa76751f9bc2d2925130a5,5,Recorded independent verification and corrected pilot provenance,main,results/primary/sensitivity.csv
+2026-12-14,Shangwen Pei,Scottt-booot,e6ea90f5b2dddf67ad49e640a950e1ab11c96fae,6,Delivered event and calibration analysis and research plots,main,results/primary/events.csv
+2026-12-14,Hengyi Xiang,hengyixiang1506-star,1773737956454e7fd5a97511af40ebc1723470a7,6,Reconstructed ordered decision counts independently,main,results/primary/events.csv
+2026-12-14,Yunfan Cui,fan-1-cui,d4d34f882c363e9cd7f23bcecca1c484732584b1,6,Matched nine checkpoints for test inference,main,results/cross_dataset/inputs.csv
+2026-12-14,Hengrui Zhang,Hengrui-bot,9aec1e96731e95b102323018ff29be588feedf35,6,Audited nine training histories and selection scores,main,results/training/curves_data.csv
+2026-12-14,Shangwen Pei,Scottt-booot,cc71e2e678f28d73047c6b2cd6ec086a8e028946,6,Integrated the two image sets using matched checkpoints,branch,results/cross_dataset/cross_dataset.csv
+2026-12-15,Hengyi Xiang,hengyixiang1506-star,e50d6adc7c6fa33a04a7a7ababb0a6d140cf1404,6,Verified the selected test contrast independently,main,results/verification/spotcheck.json
