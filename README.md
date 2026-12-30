@@ -53,4 +53,22 @@ Rebuilt results go to build/. Compare build/tables/paper_tables.md and build/tab
 - **results** contains image-level correctness, primary confidence, intermediate counts, training curves and matched summaries. **figures** contains the existing research plots in PDF, PNG and SVG.
 - [Experimental design](docs/experimental_design.md) · [Scope and limitations](docs/limitations.md) · [Checkpoint records](checkpoints/README.md)
 
-The repository contains no weights or dataset images. Cite the four contributors using CITATION.cff. Third-party datasets and model files remain subject to their own terms.
+## Licensing
+
+Copyright © 2026 Yunfan Cui, Shangwen Pei, Hengyi Xiang and Hengrui Zhang. Each license applies to the materials listed below.
+
+| Original project materials | License |
+|---|---|
+| Software in src/ and scripts/, including tests, code comments, dependency specifications and configuration files | [MIT](LICENSE) |
+| Report, figures, README, docs/, citation metadata and checkpoint documentation | [CC BY 4.0](LICENSE-CC-BY-4.0) |
+| All team-generated experimental data and compilations in results/ and checkpoints/, including derived per-image measurements, training records, tables and manifests | [CC BY 4.0](LICENSE-CC-BY-4.0) |
+
+The grant covers rights held by the authors. Third-party software, datasets, pretrained weights, fonts and other external materials retain their own terms. See [third-party notices](THIRD_PARTY_NOTICES.md). The repository contains no dataset images or model weights.
+
+## Attribution and citation
+
+For software redistribution, retain the copyright and permission notice in [LICENSE](LICENSE). For [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) materials, credit the authors, link to the source and license, retain applicable notices and indicate any changes. Suggested credit follows.
+
+> Yunfan Cui, Shangwen Pei, Hengyi Xiang and Hengrui Zhang (2026). [Does Teacher Ranking Survive Distillation under Composed Image Corruptions?](https://github.com/Scottt-booot/teacher-ranking-under-composed-corruptions) [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+For academic citations, use [CITATION.cff](CITATION.cff).
