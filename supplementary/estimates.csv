@@ -1,0 +1,3 @@
+dataset,images,avoided,corrections,net,clean_pp,clean_pp_lo,clean_pp_hi,ordered_pp,ordered_pp_lo,ordered_pp_hi,change_pp,change_pp_lo,change_pp_hi,ar_minus_a_pp,ar_minus_a_pp_lo,ar_minus_a_pp_hi,avoided_pct,avoided_pct_lo,avoided_pct_hi
+CIFAR-10.1,2000,2072,443,2515,2.35,1.45,3.233333,-2.418056,-2.954201,-1.866597,-4.768056,-5.634792,-3.849896,3.493056,3.013819,3.990278,82.385686,76.407488,88.65156
+CIFAR-10 test,10000,10450,1396,11846,1.053333,0.74,1.3635,-2.917222,-3.139451,-2.701361,-3.970556,-4.268896,-3.666375,3.290556,3.089965,3.464451,88.215431,85.698977,90.862959
