@@ -1,0 +1,30 @@
+{
+  "conditions": [
+    "clean",
+    "noise_l1",
+    "noise_l2",
+    "noise_l3",
+    "jpeg_l1",
+    "jpeg_l2",
+    "jpeg_l3",
+    "blur_l1",
+    "blur_l2",
+    "blur_l3",
+    "pixelation_l1",
+    "pixelation_l2",
+    "pixelation_l3",
+    "noise_then_jpeg_l1",
+    "noise_then_jpeg_l2",
+    "noise_then_jpeg_l3",
+    "jpeg_then_noise_l1",
+    "jpeg_then_noise_l2",
+    "jpeg_then_noise_l3",
+    "blur_then_pixelation_l1",
+    "blur_then_pixelation_l2",
+    "blur_then_pixelation_l3",
+    "pixelation_then_blur_l1",
+    "pixelation_then_blur_l2",
+    "pixelation_then_blur_l3"
+  ],
+  "view_seed": 42
+}

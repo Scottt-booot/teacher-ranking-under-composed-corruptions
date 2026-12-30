@@ -1,0 +1,26 @@
+{
+  "source_sha": "cc71e2e678f28d73047c6b2cd6ec086a8e028946",
+  "selector": {
+    "prediction_dataset": "cifar10_test",
+    "table_dataset": "CIFAR-10 test",
+    "seed": 42,
+    "view_seed": 42,
+    "condition": "noise_then_jpeg_l2",
+    "models": [
+      "S0",
+      "S_A",
+      "S_AR"
+    ],
+    "n_per_model": 10000
+  },
+  "checks": {
+    "zip_bytes_and_sha256": "PASS",
+    "checkpoint_mapping": "PASS",
+    "ids_and_labels": "PASS",
+    "prediction_and_logits": "PASS",
+    "accuracy_counts": "PASS",
+    "A2_counts": "PASS",
+    "rates_and_identity": "PASS"
+  },
+  "status": "PASS"
+}

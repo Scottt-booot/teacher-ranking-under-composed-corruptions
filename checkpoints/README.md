@@ -1,0 +1,1 @@
+Nine selected student hashes are recorded here. Original weights are omitted from the repository. Obtain the matching selected files from the authors or train new students using [the protocol](../docs/reproduction.md). New training cannot guarantee identical hashes.

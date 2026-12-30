@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+*.pt
+*.pth
+src/experiment/data/
+src/experiment/outputs/
+.env
+.DS_Store

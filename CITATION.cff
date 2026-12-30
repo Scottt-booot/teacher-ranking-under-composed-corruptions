@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this research software and credit all four authors."
+title: "Does Teacher Ranking Survive Distillation under Composed Image Corruptions?"
+type: software
+authors:
+  - family-names: Cui
+    given-names: Yunfan
+  - family-names: Pei
+    given-names: Shangwen
+  - family-names: Xiang
+    given-names: Hengyi
+  - family-names: Zhang
+    given-names: Hengrui
