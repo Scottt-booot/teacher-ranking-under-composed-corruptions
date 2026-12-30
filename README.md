@@ -1,5 +1,7 @@
 # Does Teacher Ranking Survive Distillation under Composed Image Corruptions?
 
+**English** · [简体中文](README.zh-CN.md)
+
 Yunfan Cui · Shangwen Pei · Hengyi Xiang · Hengrui Zhang
 
 [![Reproduction](https://github.com/Scottt-booot/teacher-ranking-under-composed-corruptions/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/Scottt-booot/teacher-ranking-under-composed-corruptions/actions/workflows/verify.yml)
